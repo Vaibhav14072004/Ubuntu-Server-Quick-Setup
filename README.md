@@ -19,7 +19,7 @@ sudo apt-get install git
 Clone this repository into your home directory:
 
 cd ~
-git clone https://github.com/jasonheecs/ubuntu-server-setup.git
+git clone "github repo Link"
 Run the setup script
 
 cd ubuntu-server-setup
